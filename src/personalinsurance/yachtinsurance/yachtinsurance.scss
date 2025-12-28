@@ -1,0 +1,591 @@
+@import '../../css/themes.scss';
+@import '../../css/mixins.scss';
+
+.yachtinsu-tab-imagebannermain-en {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .yachtinsu-tab-imagebannermain-en {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.yachtinsu-tab-imagebannermain-en h1.yachtinsu-banner-heading-en {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.yachtinsu-banner-con-en {
+    width: 1200px;
+    margin: 0px auto;
+}
+.yachtinsu-bdy-en {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .yachtinsu-banner-con-en {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.yachtinsu-tab-btn-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    margin-top: 30px;
+}
+.yachtinsu-tab-btn-item-en {
+    flex: 0 auto;
+    background: $white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: $vdblue;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.yachtinsu-tab-btn-item-active-en {
+    flex: 0 auto;
+    background: #b10e1f !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.yachtinsutab-banne-sec-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.yachtinsutab-banne-sec-en h1.yachtinsu-banner-heading-en {
+    flex: 0 auto;
+    padding-top: 80px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .yachtinsutab-banne-sec-en h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+
+/* ACCORDING CSS STARTS HERE **** /
+
+/*Acco*/
+.acc-container {
+    max-width: 100%;
+    width: 100%;
+  }
+  .acc {
+    margin-bottom: 10px;
+  }  
+  .acc-head-en {
+    background-color: #ccc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    padding: 8px 10px;
+    margin: 0px;
+    position: relative;
+    cursor: pointer;
+   }
+   .acc-head-en.active {
+     background-color: #b10e1f;
+     color: #fff;
+    }
+   .acc-head-en::before,
+   .acc-head-en::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    background-color: #fff;
+    transition: all .3s;
+   }
+   .acc-head-en::before {
+    right: 20px;
+    width: 3px;
+    height: 20px;
+    margin-top: -10px;
+  }
+  .acc-head-en::after {
+    right: 11px;
+    width: 20px;
+    height: 3px;
+    margin-top: -2px;
+  }
+  .acc-head-en p {
+    padding: 0px 18px 0px 0px;
+    margin: 0px;
+   }
+  .acc-content {
+    padding: 15px 10px;
+    display: none;
+  } 
+  .acc-head-en.active::before {
+      transform: rotate(90deg);
+  }
+
+.acc-content h2.person-hdtitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    
+    color: $vdblue;
+}
+.acc-content h3.person-subtitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    
+    color: $vdblue;
+    margin: 20px 0px 10px;
+}
+.acc-content h4.person-sub-twotitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 20px 0px 10px;
+}
+.acc-content p.txt-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    padding: 0px;
+    margin: 0px 0px 10px;
+}
+.acc-content .tab-keyfeatures-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+.acc-content .plin-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+
+}
+.acc-content .plin-mob-img-en img {
+    width: 100%;
+}
+/* .tab-keyfeatures-q-mob-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 10px;
+}
+.tab-keyfeatures-mob-en .tab-keyfeatures-q-mob-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.tab-keyfeatures-mob-en .tab-keyfeatures-ans-mob-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px;
+    padding: 0px;
+}
+.tab-lifinsu-fet-mob-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 18px;
+    padding: 0px;
+    justify-content: flex-start;
+    align-items: flex-start;
+} */
+/* .tab-lifinsu-fet-mob-en img {
+    flex: 0 auto;
+    width: 20px;
+    margin-right: 5px;
+    margin-top: 0px;
+}
+.tab-lifinsu-fet-mob-en strong {
+    width: 100%;
+}
+.tab-lifinsu-fet-mob-en p {
+    float: left;
+    width: 100%;
+}
+.acc-content .tab-pins-list-en-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en, .tab-pins-list-en-mob-en .lt-two-mob-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en img, .tab-pins-list-en-mob-en .lt-two-mob-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en {
+    width: 100%;
+}
+.tab-pins-list-en-mob-en .lt-two-mob-en {
+    width: 100%;
+} */
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.yachtinsu-tab-imagebannermain-en {
+    width: 100%;
+}
+.yachtinsu-banner-con-en {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.yachtinsu-dflex-en {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.yachtinsu-dlex-lft-en {
+    flex: 0 auto;
+    width: 600px;
+    padding-right: 50px;
+}
+.yachtinsu-dlex-lft-en h2.pagetitle-en {
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.yachtinsu-dlex-lft-en p.pg-txt-con {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.yachtinsu-whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.yachtinsukeyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.yachtinsukeyfeatures-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin: 0px 0px 15px 0px;
+}
+.yachtinsukeyfeatures-itemimg-en img {
+    width: 15px;
+    margin-top: 2px;
+}
+.yachtinsukeyfeatures-item-en {
+    flex: 0 auto;
+    width: 96%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    padding: 0px;
+    margin: 0px 0px 15px 10px;
+}
+h3.yachtinsu-page-sbu-title-en {
+    float: left;
+    width: 100%;
+    margin: 5px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.yachtinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+    width: 100%;
+}
+.yachtinsu-pins-list-en .yachtinsu-lt-one-en, .yachtinsu-pins-list-en .yachtinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.yachtinsu-pins-list-en .yachtinsu-lt-one-en img, .yachtinsu-pins-list-en .yachtinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.yachtinsu-pins-list-en .yachtinsu-lt-one-en {
+    width: 45%;
+}
+.yachtinsu-pins-list-en .yachtinsu-lt-two-en {
+    width: 55%;
+}
+.yachtinsu-dlex-rgt-en {
+    flex: 0 auto;
+    width: 600px;
+}
+.yachtinsu-dlex-rgt-en img {
+    width: 100%;
+}
+p.yachtinsu-txt-con {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    flex: 0 auto;
+    width: 100%;
+}
+h4.yachtinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.yachtinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.yachtinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.yachtinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.yachtinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+/* MOBILE SECTION CSS STARTS HERE */
+.yachtinsu-mob-main-en {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.yachtinsu-mob-main-en h2.yachtinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.yachtinsu-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+.yachtinsu-mob-img-en img {
+    width: 100%;
+}
+.yachtinsu-mob-txt-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.yachtinsu-mob-keypoint-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.yachtinsu-mob-keypoint-img-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+.yachtinsu-mob-keypoint-img-en img {
+    width: 21px;
+    margin-top: 4px;
+    margin-right: 5px;
+}
+.yachtinsu-mob-keypoint-item-en {
+    flex: 0 auto;
+    width: 89%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    margin: 0px 0px 15px 20px;
+}
+.yachtinsu-mob-keypoint-item-en img {
+    width: 20px;
+    margin-top: 1px;
+    margin-right: 7px;
+}
+h3.yachtinsu-whykrinsu-mob-title-en {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.yachtinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.yachtinsu-mob-whykrlist-item-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+}
+.yachtinsu-mob-whykrlist-item-en img {
+    width: 22px;
+    margin-right: 7px;
+}
+h3.yachtinsu-subtitle-en, h4.yachtinsu-subtitle-en  {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: $vdblue;
+    margin: 10px 0px;
+}
+.yachtinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.yachtinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.yachtinsu-mob-keyfeatures-img-en img {
+    width: 15px;
+}
+.yachtinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 92%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 0px 10px;
+    padding: 0px;
+}
+.yachtinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 25px 7%;
+    padding: 0px;
+}
+/* MOBILE SECTION CSS STARTS HERE */

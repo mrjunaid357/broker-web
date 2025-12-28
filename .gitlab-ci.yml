@@ -1,0 +1,124 @@
+image: asia.gcr.io/inbox-gcr/devops/builder:node
+
+variables:
+  KONG_DOMAIN: k8s.insuranceinbox.com
+
+stages:
+  - build
+  - review
+  - staging
+  - production
+  - cleanup
+  - analysis
+
+before_script:
+   - docker login -u _json_key -p "$INBOX_GCR_ACCESS_KEY" https://asia.gcr.io
+
+build:
+  tags:
+    - docker
+  stage: build
+  script:
+    - echo build
+    - docker build --pull -t "asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_PIPELINE_ID" -f DockerfileDev .
+    - docker push "asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_PIPELINE_ID"
+  only:
+    - branches
+
+production:
+  image: asia.gcr.io/inbox-gcr/devops/builder:gcp-production
+  tags:
+    - docker
+  stage: production
+  script:
+    - echo deploy
+    - docker build -t "asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_BUILD_ID" -f DockerfileProd .
+    - docker push "asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_BUILD_ID"
+    - kubectl -nproduction patch deployment $CI_PROJECT_NAME -p '{"spec":{"template":{"spec":{"containers":[{"name":"'"$CI_PROJECT_NAME"'","image":"'"asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_BUILD_ID"'"}]}}}}'
+
+  environment:
+    name: production
+    url: https://staging.insuranceinbox.com/omanbr
+  when: manual
+  only:
+    - master
+
+staging:
+  image: asia.gcr.io/inbox-gcr/devops/builder:gcp-kube-mvn-sbt
+  tags:
+    - docker
+  stage: staging
+  script:
+    - echo deploy
+    - docker build -t "asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_BUILD_ID" -f DockerfileQa .
+    - docker push "asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_BUILD_ID"
+    - kubectl -nstaging patch deployment $CI_PROJECT_NAME -p '{"spec":{"template":{"spec":{"containers":[{"name":"'"$CI_PROJECT_NAME"'","image":"'"asia.gcr.io/inbox-gcr/projects/$CI_PROJECT_NAME:$CI_BUILD_ID"'"}]}}}}'
+  environment:
+    name: staging
+    url: https://staging.insuranceinbox.in/graphql-api/graphiql
+  only:
+    - master
+
+review:
+  tags:
+    - docker
+  stage: review
+  script:
+    - echo deploy
+    - curl -sL 'https://s3.ap-south-1.amazonaws.com/iautomate/k8s/v3/create_review.sh' | sh -x -
+  environment:
+    name: review/$CI_COMMIT_REF_NAME
+    url: http://$CI_PROJECT_PATH_SLUG-$CI_ENVIRONMENT_SLUG.review.$KONG_DOMAIN/graphql-api/graphiql
+    on_stop: stop_review
+  only:
+    - branches
+  except:
+    - master
+
+sonarqube:
+  before_script:
+  - ''
+  stage: analysis
+  image: ciricihq/gitlab-sonar-scanner
+  tags:
+   - docker
+  variables:
+    SONAR_URL: http://qc.insuranceinbox.com
+    SONAR_ANALYSIS_MODE: issues
+  script:
+  - gitlab-sonar-scanner
+  when: manual
+
+
+sonarqube-reports:
+  before_script:
+  - ''
+  stage: analysis
+  image: ciricihq/gitlab-sonar-scanner
+  tags:
+   - docker
+  variables:
+    SONAR_URL: http://qc.insuranceinbox.com
+    SONAR_ANALYSIS_MODE: publish
+  script:
+  - gitlab-sonar-scanner
+  when: manual
+
+
+stop_review:
+  tags:
+    - docker
+  stage: cleanup
+  variables:
+    GIT_STRATEGY: none
+  script:
+    - echo destroy
+    - curl -sL https://s3.ap-south-1.amazonaws.com/iautomate/k8s/v3/stop_review.sh | sh -x -
+  environment:
+    name: review/$CI_COMMIT_REF_NAME
+    action: stop
+  when: manual
+  only:
+    - branches
+  except:
+    - master

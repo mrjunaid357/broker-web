@@ -1,0 +1,536 @@
+@import '../../css/mixins.scss';
+@import '../../css/themes.scss';
+
+.projectinsu-tab-imagebannermain-ar {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+  @include for-tablet-portrait-up {
+    height: 465px;
+  }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .projectinsu-tab-imagebannermain-ar {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.projectinsu-tab-imagebannermain-ar h1.projectinsu-banner-heading-ar {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;  
+    color: $vdblue;
+    text-align: center;
+}
+}
+.projectinsu-banner-con-ar {
+    width: 1200px;
+    margin: 0px auto;
+}
+.projectinsu-bdy-ar {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .projectinsu-banner-con-ar {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.projectinsu-tab-btn-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row-reverse wrap;
+    margin-top: 20px;
+    @include for-tablet-portrait-up {
+        margin-top: 10px;
+    }
+}
+.projectinsu-tab-btn-item-ar {
+    flex: 0 auto;
+    background: $white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: $vdblue;
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.projectinsu-tab-btn-item-active-ar {
+    flex: 0 auto;
+    background: $vdblue !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.propertyinsutab-banne-sec-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.propertyinsutab-banne-sec-ar h1.projectinsu-banner-heading-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    padding-top: 20px;
+    @include for-tablet-portrait-up {
+        padding-top: 40px;
+    }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .propertyinsutab-banne-sec-ar h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.projectinsu-tab-imagebannermain-ar {
+    width: 100%;
+}
+.projectinsu-banner-con-ar {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.projectinsu-dflex-ar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.projectinsu-dlex-lft-ar {
+    flex: 0 auto;
+    width: 600px;
+    padding-left: 50px;
+}
+.projectinsu-dlex-lft-ar h2.pagetitle-ar {
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.projectinsu-dlex-lft-ar p.projectinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.projectinsu-whykrinsu-title-ar {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+    text-align: right;
+}
+h3.projectinsu-page-sbu-title-ar {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+    text-align: right;
+}
+.projectinsu-pins-list-dksp-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.projectinsu-pins-list-dksp-ar .projectinsu-lt-one-dksp-ar, .projectinsu-pins-list-dksp-ar .projectinsu-lt-two-dksp-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.projectinsu-pins-list-dksp-ar .projectinsu-lt-one-dksp-ar img, .projectinsu-pins-list-dksp-ar .projectinsu-lt-two-dksp-ar img {
+    width: 15px;
+    margin-left: 10px;
+}
+.projectinsu-pins-list-dksp-ar .projectinsu-lt-one-dksp-ar {
+    width: 25%;
+}
+.projectinsu-pins-list-dksp-ar .projectinsu-lt-two-dksp-ar {
+    width: 75%;
+}
+.projectinsu-pins-list-dsk-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.projectinsu-pins-list-dsk-itemimg-ar {
+    flex: 0 auto;
+    width: 2%;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.projectinsu-pins-list-dsk-itemimg-ar img {
+    width: 15px;
+    margin-left: 5px;
+}
+.projectinsu-pins-list-dsk-item-ar {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.projectinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.projectinsu-pins-list-en .projectinsu-lt-one-en, .projectinsu-pins-list-en .projectinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.projectinsu-pins-list-en .projectinsu-lt-one-en img, .projectinsu-pins-list-en .projectinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.projectinsu-pins-list-en .projectinsu-lt-one-en {
+    width: 46%;
+}
+.projectinsu-pins-list-en .projectinsu-lt-two-en {
+    width: 54%;
+}
+.projectinsu-dlex-rgt-ar {
+    flex: 0 auto;
+    width: 600px;
+}
+.projectinsu-dlex-rgt-ar img {
+    width: 100%;
+}
+p.projectinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    flex: 0 auto;
+    width: 100%;
+    text-align: right;
+}
+h4.projectinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.projectinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.projectinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.projectinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.projectinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+.projectinsu-keypoint-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.projectinsu-keypoint-itemimg-ar {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+.projectinsu-keypoint-itemimg-ar img {
+    width: 15px;
+    margin-top: -2px;
+    margin-left: 5px;
+}
+.projectinsu-keypoint-item-ar {
+    flex: 0 auto;
+    width: 96%;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.projectinsu-kpnt-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.projectinsu-kpnt-itemimg-ar {
+    flex: 0 auto;
+    width: 2%;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.projectinsu-kpnt-itemimg-ar img {
+    width: 15px;
+    margin-left: 5px;
+    margin-top: -2px;
+}
+.projectinsu-kpnt-item-ar {
+    flex: 0 auto;
+    width: 97%;
+    margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+
+/* MOBILE SECTION CSS STARTS HERE */
+.projectinsu-mob-main-ar {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.projectinsu-mob-main-ar h2.projectinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.projectinsu-mob-img-ar {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+.projectinsu-mob-img-ar img {
+    width: 100%;
+}
+.projectinsu-mob-txt-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+h3.projectinsu-whykrinsu-mob-title-ar {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.projectinsu-pins-list-mob-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.projectinsu-pins-list-mob-itemimg-ar {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+    padding-top: 3px;
+}
+.projectinsu-pins-list-mob-itemimg-ar img {
+    width: 22px;
+}
+.projectinsu-pins-list-mob-item-ar {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-right: 20px;
+    margin-bottom: 15px;
+}
+.projectinsu-mob-whykrlist-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.projectinsu-mob-whykrlist-item-ar {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.projectinsu-mob-whykrlist-item-ar img {
+    width: 21px;
+    margin-left: 5px;
+}
+h3.projectinsu-subtitle-ar, h4.projectinsu-subtitle-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px;
+}
+.projectinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.projectinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.projectinsu-mob-keyfeatures-img-en img {
+    width: 20px;
+    padding-top: 5px
+}
+.projectinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px 20px;
+    padding: 0px;
+}
+.projectinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 20px 8%;
+    padding: 0px;
+}
+.dropdown-sec {
+    background: #F7F7F7;
+    padding: 30px 20px 20px 20px;
+    position: fixed;
+    text-align: center;
+    left: 0px;
+    right: 0px;
+    top: 65px;
+    border-bottom: #ECECEC solid 1px;
+}
+.form-select {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: $vdblue !important;
+    height: 45px !important;
+    
+}
+.form-select option {
+    margin: 10px 0px !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+/* MOBILE SECTION CSS STARTS HERE */

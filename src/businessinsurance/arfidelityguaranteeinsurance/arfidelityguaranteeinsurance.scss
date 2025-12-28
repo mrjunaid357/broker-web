@@ -1,0 +1,550 @@
+@import '../../css/mixins.scss';
+@import '../../css/themes.scss';
+
+.fidelityguarinsu-tab-imagebannermain-ar {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+  @include for-tablet-portrait-up {
+    height: 465px;
+  }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .fidelityguarinsu-tab-imagebannermain-ar {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.fidelityguarinsu-tab-imagebannermain-ar h1.fidelityguarinsu-banner-heading-ar {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.fidelityguarinsu-banner-con-ar {
+    width: 1200px;
+    margin: 0px auto;
+}
+.fidelityguarinsu-bdy-ar {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .fidelityguarinsu-banner-con-ar {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.fidelityguarinsu-tab-btn-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row-reverse wrap;
+    margin-top: 20px;
+    @include for-tablet-portrait-up {
+        margin-top: 10px;
+    }
+    .fidelityguarinsu-tab-btn-item-ar {
+        flex: 0 auto;
+        background: $white;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: $vdblue;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    .fidelityguarinsu-tab-btn-item-active-ar {
+        flex: 0 auto;
+        background: $vdblue !important;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: #fff;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.propertyinsutab-banne-sec-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.propertyinsutab-banne-sec-ar h1.fidelityguarinsu-banner-heading-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    padding-top: 20px;
+    @include for-tablet-portrait-up {
+        padding-top: 40px;
+    }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .propertyinsutab-banne-sec-ar h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.fidelityguarinsu-tab-imagebannermain-ar {
+    width: 100%;
+}
+.fidelityguarinsu-banner-con-ar {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.fidelityguarinsu-dflex-ar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.fidelityguarinsu-dlex-lft-ar {
+    flex: 0 auto;
+    width: 600px;
+    padding-left: 50px;
+}
+.fidelityguarinsu-dlex-lft-ar h2.pagetitle-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.fidelityguarinsu-dlex-lft-ar p.fidelityguarinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+.fidelityguarinsu-dlex-lft-ar h3.whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.fidelityguarinsu-whykrinsu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.fidelityguarinsu-page-sbu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.fidelityguarinsu-pins-list-dksp-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.fidelityguarinsu-pins-list-dksp-ar .fidelityguarinsu-lt-one-dksp-ar, .fidelityguarinsu-pins-list-dksp-ar .fidelityguarinsu-lt-two-dksp-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.fidelityguarinsu-pins-list-dksp-ar .fidelityguarinsu-lt-one-dksp-ar img, .fidelityguarinsu-pins-list-dksp-ar .fidelityguarinsu-lt-two-dksp-ar img {
+    width: 15px;
+    margin-left: 10px;
+}
+.fidelityguarinsu-pins-list-dksp-ar .fidelityguarinsu-lt-one-dksp-ar {
+    width: 25%;
+}
+.fidelityguarinsu-pins-list-dksp-ar .fidelityguarinsu-lt-two-dksp-ar {
+    width: 75%;
+}
+.fidelityguarinsu-pins-list-dsk-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.fidelityguarinsu-pins-list-dsk-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+.fidelityguarinsu-pins-list-dsk-itemimg-en img {
+    width: 15px;
+}
+.fidelityguarinsu-pins-list-dsk-item-en {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.fidelityguarinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.fidelityguarinsu-pins-list-en .fidelityguarinsu-lt-one-en, .fidelityguarinsu-pins-list-en .fidelityguarinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.fidelityguarinsu-pins-list-en .fidelityguarinsu-lt-one-en img, .fidelityguarinsu-pins-list-en .fidelityguarinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.fidelityguarinsu-pins-list-en .fidelityguarinsu-lt-one-en {
+    width: 46%;
+}
+.fidelityguarinsu-pins-list-en .fidelityguarinsu-lt-two-en {
+    width: 54%;
+}
+.fidelityguarinsu-dlex-rgt-ar {
+    flex: 0 auto;
+    width: 600px;
+}
+.fidelityguarinsu-dlex-rgt-ar img {
+    width: 100%;
+}
+p.fidelityguarinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    flex: 0 auto;
+    width: 100%;
+}
+h4.fidelityguarinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.fidelityguarinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.fidelityguarinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.fidelityguarinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.fidelityguarinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+.fidelityguarinsu-keypoint-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.fidelityguarinsu-keypoint-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+.fidelityguarinsu-keypoint-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+.fidelityguarinsu-keypoint-item-en {
+    flex: 0 auto;
+    width: 96%;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+.fidelityguarinsu-kpnt-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.fidelityguarinsu-kpnt-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+.fidelityguarinsu-kpnt-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+.fidelityguarinsu-kpnt-item-en {
+    flex: 0 auto;
+    width: 97%;
+    margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+
+/* MOBILE SECTION CSS STARTS HERE */
+.fidelityguarinsu-mob-main-en {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.fidelityguarinsu-mob-main-en h2.fidelityguarinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.fidelityguarinsu-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+.fidelityguarinsu-mob-img-en img {
+    width: 100%;
+}
+.fidelityguarinsu-mob-txt-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+h3.fidelityguarinsu-whykrinsu-mob-title-en {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.fidelityguarinsu-pins-list-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.fidelityguarinsu-pins-list-mob-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+    padding-top: 3px;
+}
+.fidelityguarinsu-pins-list-mob-itemimg-en img {
+    width: 22px;
+}
+.fidelityguarinsu-pins-list-mob-item-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+.fidelityguarinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.fidelityguarinsu-mob-whykrlist-item-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.fidelityguarinsu-mob-whykrlist-item-en img {
+    width: 21px;
+    margin-left: 5px;
+}
+h3.fidelityguarinsu-subtitle-en, h4.fidelityguarinsu-subtitle-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px;
+}
+.fidelityguarinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.fidelityguarinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.fidelityguarinsu-mob-keyfeatures-img-en img {
+    width: 20px;
+    padding-top: 5px
+}
+.fidelityguarinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px 20px;
+    padding: 0px;
+}
+.fidelityguarinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 20px 8%;
+    padding: 0px;
+}
+.dropdown-sec {
+    background: #F7F7F7;
+    padding: 30px 20px 20px 20px;
+    position: fixed;
+    text-align: center;
+    left: 0px;
+    right: 0px;
+    top: 65px;
+    border-bottom: #ECECEC solid 1px;
+}
+.form-select {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: $vdblue !important;
+    height: 45px !important;
+    
+}
+.form-select option {
+    margin: 10px 0px !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+/* MOBILE SECTION CSS STARTS HERE */

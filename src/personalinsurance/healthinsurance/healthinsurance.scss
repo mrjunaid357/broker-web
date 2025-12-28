@@ -1,0 +1,651 @@
+@import '../../css/themes.scss';
+@import '../../css/mixins.scss';
+
+.healthinsu-tab-imagebannermain-en {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .healthinsu-tab-imagebannermain-en {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.healthinsu-tab-imagebannermain-en h1.healthinsu-banner-heading-en {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.healthinsu-banner-con-en {
+    width: 1200px;
+    margin: 0px auto;
+}
+.healthinsu-bdy-en {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .healthinsu-banner-con-en {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.healthinsu-tab-btn-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    margin-top: 30px;
+}
+.healthinsu-tab-btn-item-en {
+    flex: 0 auto;
+    background: $white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: $vdblue;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.healthinsu-tab-btn-item-active-en {
+    flex: 0 auto;
+    background: #b10e1f !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.healthinsutab-banne-sec-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.healthinsutab-banne-sec-en h1.healthinsu-banner-heading-en {
+    flex: 0 auto;
+    padding-top: 80px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .healthinsutab-banne-sec-en h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+
+/* ACCORDING CSS STARTS HERE **** /
+
+/*Acco*/
+.acc-container {
+    max-width: 100%;
+    width: 100%;
+  }
+  .acc {
+    margin-bottom: 10px;
+  }  
+  .acc-head-en {
+    background-color: #ccc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    padding: 8px 10px;
+    margin: 0px;
+    position: relative;
+    cursor: pointer;
+   }
+   .acc-head-en.active {
+     background-color: #b10e1f;
+     color: #fff;
+    }
+   .acc-head-en::before,
+   .acc-head-en::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    background-color: #fff;
+    transition: all .3s;
+   }
+   .acc-head-en::before {
+    right: 20px;
+    width: 3px;
+    height: 20px;
+    margin-top: -10px;
+  }
+  .acc-head-en::after {
+    right: 11px;
+    width: 20px;
+    height: 3px;
+    margin-top: -2px;
+  }
+  .acc-head-en p {
+    padding: 0px 18px 0px 0px;
+    margin: 0px;
+   }
+  .acc-content {
+    padding: 15px 10px;
+    display: none;
+  } 
+  .acc-head-en.active::before {
+      transform: rotate(90deg);
+  }
+
+.acc-content h2.person-hdtitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    
+    color: $vdblue;
+}
+.acc-content h3.person-subtitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    
+    color: $vdblue;
+    margin: 20px 0px 10px;
+}
+.acc-content h4.person-sub-twotitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 20px 0px 10px;
+}
+.acc-content p.txt-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    padding: 0px;
+    margin: 0px 0px 10px;
+}
+.acc-content .tab-keyfeatures-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+.acc-content .plin-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+
+}
+.acc-content .plin-mob-img-en img {
+    width: 100%;
+}
+/* .tab-keyfeatures-q-mob-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 10px;
+}
+.tab-keyfeatures-mob-en .tab-keyfeatures-q-mob-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.tab-keyfeatures-mob-en .tab-keyfeatures-ans-mob-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px;
+    padding: 0px;
+}
+.tab-lifinsu-fet-mob-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 18px;
+    padding: 0px;
+    justify-content: flex-start;
+    align-items: flex-start;
+} */
+/* .tab-lifinsu-fet-mob-en img {
+    flex: 0 auto;
+    width: 20px;
+    margin-right: 5px;
+    margin-top: 0px;
+}
+.tab-lifinsu-fet-mob-en strong {
+    width: 100%;
+}
+.tab-lifinsu-fet-mob-en p {
+    float: left;
+    width: 100%;
+}
+.acc-content .tab-pins-list-en-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en, .tab-pins-list-en-mob-en .lt-two-mob-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en img, .tab-pins-list-en-mob-en .lt-two-mob-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en {
+    width: 100%;
+}
+.tab-pins-list-en-mob-en .lt-two-mob-en {
+    width: 100%;
+} */
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.healthinsu-tab-imagebannermain-en {
+    width: 100%;
+}
+.healthinsu-banner-con-en {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.healthinsu-dflex-en {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.healthinsu-dlex-lft-en {
+    flex: 0 auto;
+    width: 600px;
+    padding-right: 50px;
+}
+.healthinsu-dlex-lft-en h2.pagetitle-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.healthinsu-dlex-lft-en p.healthinsu-pg-txt-con {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+p.healthinsu-pg-txt-con {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.healthinsu-whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.healthinsu-page-sbu-title-en {
+    float: left;
+    width: 100%;
+    margin: 5px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.healthinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+    width: 100%;
+}
+.healthinsu-pins-list-en .healthinsu-lt-one-en, .healthinsu-pins-list-en .healthinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.healthinsu-pins-list-en .healthinsu-lt-one-en img, .healthinsu-pins-list-en .healthinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.healthinsu-pins-list-en .healthinsu-lt-one-en {
+    width: 25%;
+}
+.healthinsu-pins-list-en .healthinsu-lt-two-en {
+    width: 75%;
+}
+
+
+
+.healthinsu-dlex-rgt-en {
+    flex: 0 auto;
+    width: 600px;
+}
+.healthinsu-dlex-rgt-en img {
+    width: 100%;
+}
+p.healthinsu-txt-con {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    flex: 0 auto;
+    width: 100%;
+}
+h4.healthinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.healthinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.healthinsu-keyfeatures-lft-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+.healthinsu-keyfeatures-lft-en img {
+    width: 15px;
+}
+.healthinsu-keyfeatures-rgt-en {
+    flex: 0 auto;
+    width: 96%;
+    margin: 0px 3px 15px 0px;
+    padding: 0px 0px 0px 10px;
+}
+.healthinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.healthinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.healthinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+.healthinsu-kfet-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+.healthinsu-kfet-lft-en {
+    flex: 0 auto;
+    width: 2%;
+    margin: 0px 0px 15px 0px;
+}
+.healthinsu-kfet-lft-en img {
+    width: 15px;
+    margin-top: -1px;
+}
+.healthinsu-kfet-rgt-en {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 15px 0px;
+}
+
+
+/* Personal Insurance */
+/* .plin-tab-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+.plin-tab-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 20px;
+}
+.plin-tab-keyfeatures-q-en img {
+    width: 15px;
+}
+.plin-tab-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 98%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    padding: 0px;
+    margin: 0px;
+    margin-bottom: 20px;
+} */
+
+.keyfeatures {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+p.lifinsu-fet {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 15px;
+    padding: 0px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+p.lifinsu-fet img {
+    width: 15px;
+    margin-right: 7px;
+    margin-top: 3px;
+}
+p.subtxt {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    padding-left: 4%;
+}
+/* MOBILE SECTION CSS STARTS HERE */
+.healthinsu-mob-main-en {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.healthinsu-mob-main-en h2.healthinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.healthinsu-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+
+}
+.healthinsu-mob-img-en img {
+    width: 100%;
+}
+.healthinsu-mob-txt-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+h3.healthinsu-whykrinsu-mob-title-en {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.healthinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.healthinsu-mob-whykrlist-item-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+}
+.healthinsu-mob-whykrlist-item-en img {
+    width: 22px;
+    margin-right: 7px;
+}
+h3.healthinsu-subtitle-en, h4.healthinsu-subtitle-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: $vdblue;
+    margin: 10px 0px;
+}
+.healthinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.healthinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.healthinsu-mob-keyfeatures-img-en img {
+    width: 23px;
+    margin-top: 5px;
+}
+.healthinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 89%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    margin: 0px 0px 20px 25px;
+    padding: 0px;
+}
+.healthinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 25px 7%;
+    padding: 0px;
+}
+/* MOBILE SECTION CSS STARTS HERE */

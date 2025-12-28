@@ -1,0 +1,481 @@
+@import '../../css/themes.scss';
+@import '../../css/mixins.scss';
+
+.personal-accinsu-tab-imagebannermain-ar {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .personal-accinsu-tab-imagebannermain-ar {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.personal-accinsu-tab-imagebannermain-ar h1.personal-accinsu-banner-heading-ar {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.personal-accinsu-banner-con-ar {
+    width: 1200px;
+    margin: 0px auto;
+}
+.personal-accinsu-bdy-ar {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .personal-accinsu-banner-con-ar {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.personal-accinsu-tab-btn-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row-reverse wrap;
+    margin-top: 20px;
+    @include for-tablet-portrait-up {
+        margin-top: 10px;
+    }
+    .personal-accinsu-tab-btn-item-ar {
+        flex: 0 auto;
+        background: $white;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: $vdblue;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    .personal-accinsu-tab-btn-item-active-ar {
+        flex: 0 auto;
+        background: $vdblue !important;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: #fff;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.personal-accinsutab-banne-sec-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.personal-accinsutab-banne-sec-ar h1.personal-accinsu-banner-heading-ar {
+    flex: 0 auto;
+    padding-top: 80px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .personal-accinsutab-banne-sec-ar h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.personal-accinsu-tab-imagebannermain-ar {
+    width: 100%;
+}
+.personal-accinsu-banner-con-ar {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.personal-accinsu-dflex-ar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.personal-accinsu-dlex-lft-ar {
+    flex: 0 auto;
+    width: 600px;
+    padding-left: 50px;
+}
+.personal-accinsu-dlex-lft-ar h2.pagetitle-ar {
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.personal-accinsu-dlex-lft-ar p.pg-txt-con-ar {
+    text-align: right;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+.personal-accinsu-dlex-lft-ar h3.whykrinsu-title-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.personal-accinsu-whykrinsu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.personal-accinsu-pins-list-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.personal-accinsu-pins-list-ar .personal-accinsu-lt-one-ar, .personal-accinsu-pins-list-ar .personal-accinsu-lt-two-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.personal-accinsu-pins-list-ar .personal-accinsu-lt-one-ar img, .personal-accinsu-pins-list-ar .personal-accinsu-lt-two-ar img {
+    width: 15px;
+    margin-left: 10px;
+}
+.personal-accinsu-pins-list-ar .personal-accinsu-lt-one-ar {
+    width: 25%;
+}
+.personal-accinsu-pins-list-ar .personal-accinsu-lt-two-ar {
+    width: 75%;
+}
+.peraccinsu-tab-lifinsu-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin: 10px 0px 0px 0px;
+}
+.peraccinsu-tab-lifinsu-item-ar {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 15px;
+    padding: 0px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.peraccinsu-tab-lifinsu-item-ar img {
+    flex: 0 auto;
+    width: 15px;
+    margin-left: 10px;
+    margin-top: 0px;
+}
+.personal-accinsu-dlex-rgt-ar {
+    flex: 0 auto;
+    width: 600px;
+}
+.personal-accinsu-dlex-rgt-ar img {
+    width: 100%;
+}
+p.personal-accinsu-txt-con-ar {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    flex: 0 auto;
+    width: 100%;
+}
+h4.personal-accinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.personal-accinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.personal-accinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: right;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.personal-accinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.personal-accinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+h3.personal-accinsu-page-sbu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 5px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+p.personal-accinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+.personal-accinsu-dsk-keyfeatures-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+.personal-accinsu-dsk-keyfeatures-img-ar {
+    flex: 0 auto;
+    width: 2%;
+    text-align: right;
+    margin: 0px 0px 15px 0px;
+}
+.personal-accinsu-dsk-keyfeatures-img-ar img {
+    width: 15px;
+}
+.personal-accinsu-dsk-keyfeatures-q-ar {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 15px 0px;
+    padding: 0px;
+}
+.personal-accinsu-dsk-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 10px 25px 8%;
+    padding: 0px;
+}
+
+/* MOBILE SECTION CSS STARTS HERE */
+.personal-accinsu-mob-main-ar {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.personal-accinsu-mob-main-ar h2.personal-accinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.personal-accinsu-mob-img-ar {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+
+}
+.personal-accinsu-mob-img-ar img {
+    width: 100%;
+
+}
+.personal-accinsu-mob-txt-ar {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.personal-accinsu-tbpoints-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+}
+.personal-accinsu-tbpoints-imgitem-ar {
+    flex: 0 auto;
+    width: 3%;
+    color: $vdblue;
+    margin: 0px 0px 15px;
+    padding: 0px;
+}
+.personal-accinsu-tbpoints-imgitem-ar img {
+    flex: 0 auto;
+    width: 21px;
+    margin-right: 15px;
+    margin-top: 4px;
+}
+.personal-accinsu-tbpoints-item-ar {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 15px 20px;
+    padding: 0px;
+}
+h3.personal-accinsu-whykrinsu-mob-title-ar {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.personal-accinsu-mob-whykrlist-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.personal-accinsu-mob-whykrlist-item-ar {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.personal-accinsu-mob-whykrlist-item-ar img {
+    width: 21px;
+    margin-left: 10px;
+}
+h3.personal-accinsu-subtitle-ar, h4.personal-accinsu-subtitle-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px;
+}
+.personal-accinsu-mob-keyfeatures-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 10px;
+    .personal-accinsu-mob-keyfeatures-img-ar {
+        flex: 0 auto;
+        width: 3%;
+        img {
+            width: 21px;
+            margin-top: 4px;
+        }
+    }
+    .personal-accinsu-mob-keyfeatures-q-ar {
+        flex: 0 auto;
+        width: 90%;
+        font-family: 'Poppins', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        color: $black;
+        text-align: right;
+        margin: 0px 10px 0px 0px;
+        padding: 0px;
+    }
+    .personal-accinsu-mob-keyfeatures-ans-ar {
+        flex: 0 auto;
+        width: 100%;
+        font-family: 'Poppins', sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        color: $vdblue;
+        text-align: right;
+        margin: 10px 10px 25px 8%;
+        padding: 0px;
+    }
+}
+/* MOBILE SECTION CSS STARTS HERE */

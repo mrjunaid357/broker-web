@@ -1,0 +1,624 @@
+@import '../../css/mixins.scss';
+@import '../../css/themes.scss';
+.cybercrimeinsutab-imagebannermain-ar {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+    background-size: cover;
+    background-position: top;
+    @include for-tablet-portrait-up {
+      height: 465px;
+    }
+}
+
+@media all and (min-width:320px) and (max-width: 767px) {
+    .cybercrimeinsutab-imagebannermain-ar {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+    }
+
+    .cybercrimeinsutab-imagebannermain-ar h1.cybercrimeinsubanner-heading-ar {
+        display: block;
+        width: 100%;
+        font-family: 'Poppins', sans-serif;
+        font-size: 32px;
+        font-weight: bold;
+        color: $vdblue;
+        text-align: center;
+    }
+}
+
+.cybercrimeinsubanner-con-ar {
+    width: 1200px;
+    margin: 0px auto;
+}
+
+.cybercrimeinsubdy-ar {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+@media all and (min-width:320px) and (max-width: 767px) {
+    .cybercrimeinsubanner-con-ar {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.cybercrimeinsu-tab-btn-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row-reverse wrap;
+    margin-top: 20px;
+    @include for-tablet-portrait-up {
+        margin-top: 10px;
+    }
+    .cybercrimeinsu-tab-btn-item-ar {
+        flex: 0 auto;
+        background: $white;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: $vdblue;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    .cybercrimeinsu-tab-btn-item-active-ar {
+        flex: 0 auto;
+        background: $vdblue !important;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: #fff;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.propertyinsutab-banne-sec-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.propertyinsutab-banne-sec-ar h1.cybercrimeinsubanner-heading-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    padding-top: 20px;
+    @include for-tablet-portrait-up {
+        padding-top: 40px;
+    }
+}
+
+@media all and (min-width:320px) and (max-width: 767px) {
+    .propertyinsutab-banne-sec-ar h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {}
+
+@media screen and (max-width: 400px) {}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {}
+
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+    .cybercrimeinsutab-imagebannermain-ar {
+        width: 100%;
+    }
+
+    .cybercrimeinsubanner-con-ar {
+        width: 98%;
+        margin: 0px auto;
+        padding: 20px;
+    }
+}
+
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.cybercrimeinsudflex-ar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+
+.cybercrimeinsudlex-lft-ar {
+    flex: 0 auto;
+    width: 600px;
+    padding-left: 50px;
+}
+
+.cybercrimeinsudlex-lft-ar h2.pagetitle-ar {
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.cybercrimeinsudlex-lft-ar p.cybercrimeinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.cybercrimeinsu-whykrinsu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 15px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+h3.cybercrimeinsuwhykrinsu-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+h3.cybercrimeinsu-page-sbu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.cybercrimeinsupins-list-lftdksp-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.cybercrimeinsupins-list-lftdksp-ar .cybercrimeinsult-one-lftdksp-ar,
+.cybercrimeinsupins-list-lftdksp-ar .cybercrimeinsult-two-lftdksp-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.cybercrimeinsupins-list-lftdksp-ar .cybercrimeinsult-one-lftdksp-ar img,
+.cybercrimeinsupins-list-lftdksp-ar .cybercrimeinsult-two-lftdksp-ar img {
+    width: 15px;
+    margin-left: 10px;
+}
+
+.cybercrimeinsupins-list-lftdksp-ar .cybercrimeinsult-one-lftdksp-ar {
+    width: 25%;
+}
+
+.cybercrimeinsupins-list-lftdksp-ar .cybercrimeinsult-two-lftdksp-ar {
+    width: 75%;
+}
+
+.cybercrimeinsupins-list-dksp-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+}
+
+.cybercrimeinsupins-list-dksp-en .cybercrimeinsult-one-dksp-en,
+.cybercrimeinsupins-list-dksp-en .cybercrimeinsult-two-dksp-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.cybercrimeinsupins-list-dksp-en .cybercrimeinsult-one-dksp-en img,
+.cybercrimeinsupins-list-dksp-en .cybercrimeinsult-two-dksp-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+
+.cybercrimeinsupins-list-dksp-en .cybercrimeinsult-one-dksp-en {
+    width: 20%;
+}
+
+.cybercrimeinsupins-list-dksp-en .cybercrimeinsult-two-dksp-en {
+    width: 80%;
+}
+.cybercrimeinsupins-lft-dsk-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+    .cybercrimeinsupins-lft-dsk-itemimg-ar {
+        flex: 0 auto;
+        width: 3%;
+        text-align: right;
+        margin-bottom: 15px;
+        img {
+            width: 15px;
+        }
+    }
+    .cybercrimeinsupins-lft-dsk-item-ar {
+        flex: 0 auto;
+        width: 95%;
+        font-family: 'Poppins', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        color: $black;
+        text-align: right;
+        margin-right: 10px;
+        margin-bottom: 15px;
+    }
+}
+.cybercrimeinsupins-list-dsk-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+    .cybercrimeinsupins-list-dsk-itemimg-ar {
+        flex: 0 auto;
+        width: 2%;
+        margin-bottom: 15px;
+        img {
+            width: 15px;
+        }
+    }
+    .cybercrimeinsupins-list-dsk-item-ar {
+        flex: 0 auto;
+        width: 95%;
+        font-family: 'Poppins', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        color: $black;
+        text-align: right;
+        margin-right: 15px;
+        margin-bottom: 15px;
+    }
+}
+.cybercrimeinsupins-list-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+
+.cybercrimeinsupins-list-en .cybercrimeinsult-one-en,
+.cybercrimeinsupins-list-en .cybercrimeinsult-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.cybercrimeinsupins-list-en .cybercrimeinsult-one-en img,
+.cybercrimeinsupins-list-en .cybercrimeinsult-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+
+.cybercrimeinsupins-list-en .cybercrimeinsult-one-en {
+    width: 46%;
+}
+
+.cybercrimeinsupins-list-en .cybercrimeinsult-two-en {
+    width: 54%;
+}
+
+.cybercrimeinsudlex-rgt-ar {
+    flex: 0 auto;
+    width: 600px;
+}
+
+.cybercrimeinsudlex-rgt-ar img {
+    width: 100%;
+}
+
+p.cybercrimeinsutxt-con-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    flex: 0 auto;
+    width: 100%;
+}
+
+h4.cybercrimeinsukeyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.cybercrimeinsukeyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.cybercrimeinsukeyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+
+.cybercrimeinsukeyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+
+.cybercrimeinsukeyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+
+.cybercrimeinsukeypoint-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.cybercrimeinsukeypoint-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+
+.cybercrimeinsukeypoint-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+
+.cybercrimeinsukeypoint-item-en {
+    flex: 0 auto;
+    width: 96%;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+.cybercrimeinsukpnt-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.cybercrimeinsukpnt-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+
+.cybercrimeinsukpnt-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+
+.cybercrimeinsukpnt-item-en {
+    flex: 0 auto;
+    width: 97%;
+    margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+
+/* MOBILE SECTION CSS STARTS HERE */
+.cybercrimeinsumob-main-ar {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+
+.cybercrimeinsumob-main-ar h2.cybercrimeinsumob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+
+.cybercrimeinsumob-img-ar {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+
+.cybercrimeinsumob-img-ar img {
+    width: 100%;
+}
+
+.cybercrimeinsumob-txt-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+
+h3.cybercrimeinsuwhykrinsu-mob-title-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.cybercrimeinsupins-list-mob-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+
+.cybercrimeinsupins-list-mob-itemimg-ar {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+    padding-top: 3px;
+}
+
+.cybercrimeinsupins-list-mob-itemimg-ar img {
+    width: 22px;
+}
+
+.cybercrimeinsupins-list-mob-item-ar {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+
+.cybercrimeinsumob-whykrlist-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.cybercrimeinsumob-whykrlist-item-ar {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.cybercrimeinsumob-whykrlist-item-ar img {
+    width: 21px;
+    margin-left: 15px;
+}
+
+h3.cybercrimeinsusubtitle-ar,
+h4.cybercrimeinsusubtitle-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px;
+}
+.dropdown-sec {
+    background: #F7F7F7;
+    padding: 30px 20px 20px 20px;
+    position: fixed;
+    text-align: center;
+    left: 0px;
+    right: 0px;
+    top: 65px;
+    border-bottom: #ECECEC solid 1px;
+}
+
+.form-select {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: $vdblue !important;
+    height: 45px !important;
+
+}
+
+.form-select option {
+    margin: 10px 0px !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+
+/* MOBILE SECTION CSS STARTS HERE */

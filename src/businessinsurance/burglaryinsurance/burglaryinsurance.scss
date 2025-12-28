@@ -1,0 +1,621 @@
+@import '../../css/mixins.scss';
+@import '../../css/themes.scss';
+
+.burglaryinsu-tab-imagebannermain-en {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+    background-size: cover;
+    background-position: top;
+    @include for-tablet-portrait-up {
+      height: 465px;
+    }
+}
+
+@media all and (min-width:320px) and (max-width: 767px) {
+    .burglaryinsu-tab-imagebannermain-en {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+    }
+
+    .burglaryinsu-tab-imagebannermain-en h1.burglaryinsu-banner-heading-en {
+        display: block;
+        width: 100%;
+        font-family: 'Poppins', sans-serif;
+        font-size: 32px;
+        font-weight: bold;
+        color: $vdblue;
+        text-align: center;
+    }
+}
+
+.burglaryinsu-banner-con-en {
+    width: 1200px;
+    margin: 0px auto;
+}
+
+.burglaryinsu-bdy-en {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+@media all and (min-width:320px) and (max-width: 767px) {
+    .burglaryinsu-banner-con-en {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.burglaryinsu-tab-btn-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    margin-top: 30px;
+}
+
+.burglaryinsu-tab-btn-item-en {
+    flex: 0 auto;
+    background: $white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: $vdblue;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.burglaryinsu-tab-btn-item-active-en {
+    flex: 0 auto;
+    background: #b10e1f !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.burglaryinsutab-banne-sec-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.burglaryinsutab-banne-sec-en h1.burglaryinsu-banner-heading-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    padding-top: 20px;
+    @include for-tablet-portrait-up {
+        padding-top: 40px;
+    }
+}
+
+@media all and (min-width:320px) and (max-width: 767px) {
+    .burglaryinsutab-banne-sec-en h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {}
+
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+    .burglaryinsu-tab-imagebannermain-en {
+        width: 100%;
+    }
+
+    .burglaryinsu-banner-con-en {
+        width: 98%;
+        margin: 0px auto;
+        padding: 20px;
+    }
+}
+
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.burglaryinsu-dflex-en {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+
+.burglaryinsu-dlex-lft-en {
+    flex: 0 auto;
+    width: 600px;
+    padding-right: 50px;
+}
+
+.burglaryinsu-dlex-lft-en h2.pagetitle-en {
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.burglaryinsu-dlex-lft-en p.burglaryinsu-pg-txt-con {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.burglaryinsu-dlex-lft-en h3.burglaryinsu-whykrinsu-title-en {
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+h3.burglaryinsu-whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+h3.burglaryinsu-page-sbu-title-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.burglaryinsu-pins-list-lftdksp-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+}
+
+.burglaryinsu-pins-list-lftdksp-en .burglaryinsu-lt-one-lftdksp-en,
+.burglaryinsu-pins-list-lftdksp-en .burglaryinsu-lt-two-lftdksp-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.burglaryinsu-pins-list-lftdksp-en .burglaryinsu-lt-one-lftdksp-en img,
+.burglaryinsu-pins-list-lftdksp-en .burglaryinsu-lt-two-lftdksp-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+
+.burglaryinsu-pins-list-lftdksp-en .burglaryinsu-lt-one-lftdksp-en {
+    width: 25%;
+}
+
+.burglaryinsu-pins-list-lftdksp-en .burglaryinsu-lt-two-lftdksp-en {
+    width: 75%;
+}
+
+.burglaryinsu-pins-list-dksp-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+}
+
+.burglaryinsu-pins-list-dksp-en .burglaryinsu-lt-one-dksp-en,
+.burglaryinsu-pins-list-dksp-en .burglaryinsu-lt-two-dksp-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.burglaryinsu-pins-list-dksp-en .burglaryinsu-lt-one-dksp-en img,
+.burglaryinsu-pins-list-dksp-en .burglaryinsu-lt-two-dksp-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+
+.burglaryinsu-pins-list-dksp-en .burglaryinsu-lt-one-dksp-en {
+    width: 20%;
+}
+
+.burglaryinsu-pins-list-dksp-en .burglaryinsu-lt-two-dksp-en {
+    width: 80%;
+}
+
+.burglaryinsu-pins-list-dsk-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+
+.burglaryinsu-pins-list-dsk-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-pins-list-dsk-itemimg-en img {
+    width: 15px;
+}
+
+.burglaryinsu-pins-list-dsk-item-en {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+
+.burglaryinsu-pins-list-en .burglaryinsu-lt-one-en,
+.burglaryinsu-pins-list-en .burglaryinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.burglaryinsu-pins-list-en .burglaryinsu-lt-one-en img,
+.burglaryinsu-pins-list-en .burglaryinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+
+.burglaryinsu-pins-list-en .burglaryinsu-lt-one-en {
+    width: 46%;
+}
+
+.burglaryinsu-pins-list-en .burglaryinsu-lt-two-en {
+    width: 54%;
+}
+
+.burglaryinsu-dlex-rgt-en {
+    flex: 0 auto;
+    width: 600px;
+}
+
+.burglaryinsu-dlex-rgt-en img {
+    width: 100%;
+}
+
+p.burglaryinsu-txt-con {
+    float: left;
+    width: 100%;
+    flex: 0 auto;
+    width: 100%;
+}
+
+h4.burglaryinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.burglaryinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.burglaryinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+
+.burglaryinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+
+.burglaryinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+
+.burglaryinsu-keypoint-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.burglaryinsu-keypoint-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-keypoint-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+
+.burglaryinsu-keypoint-item-en {
+    flex: 0 auto;
+    width: 96%;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-kpnt-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.burglaryinsu-kpnt-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-kpnt-itemimg-en img {
+    width: 15px;
+    margin-top: 4px;
+}
+
+.burglaryinsu-kpnt-item-en {
+    flex: 0 auto;
+    width: 97%;
+    margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+
+/* MOBILE SECTION CSS STARTS HERE */
+.burglaryinsu-mob-main-en {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+
+.burglaryinsu-mob-main-en h2.burglaryinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+
+.burglaryinsu-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+
+.burglaryinsu-mob-img-en img {
+    width: 100%;
+}
+
+.burglaryinsu-mob-txt-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+
+h3.burglaryinsu-whykrinsu-mob-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.burglaryinsu-pins-list-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+
+.burglaryinsu-pins-list-mob-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+    padding-top: 3px;
+}
+
+.burglaryinsu-pins-list-mob-itemimg-en img {
+    width: 22px;
+}
+
+.burglaryinsu-pins-list-mob-item-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+
+.burglaryinsu-mob-whykrlist-item-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+}
+
+.burglaryinsu-mob-whykrlist-item-en img {
+    width: 21px;
+    margin-right: 5px;
+}
+
+h3.burglaryinsu-subtitle-en,
+h4.burglaryinsu-subtitle-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px;
+}
+
+.burglaryinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.burglaryinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+
+.burglaryinsu-mob-keyfeatures-img-en img {
+    width: 20px;
+    padding-top: 5px
+}
+
+.burglaryinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px 20px;
+    padding: 0px;
+}
+
+.burglaryinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 20px 8%;
+    padding: 0px;
+}
+
+.dropdown-sec {
+    background: #F7F7F7;
+    padding: 30px 20px 20px 20px;
+    position: fixed;
+    text-align: center;
+    left: 0px;
+    right: 0px;
+    top: 65px;
+    border-bottom: #ECECEC solid 1px;
+}
+
+.form-select {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: $vdblue !important;
+    height: 45px !important;
+
+}
+
+.form-select option {
+    margin: 10px 0px !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+
+/* MOBILE SECTION CSS STARTS HERE */

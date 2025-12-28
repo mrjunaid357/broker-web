@@ -1,0 +1,12 @@
+FROM node:latest
+MAINTAINER sumit "sumit@insuranceinbox.com"
+RUN mkdir -p /usr/broker-web/app
+WORKDIR /usr/broker-web/app
+RUN npm -g install yarn --force
+COPY package.json yarn.lock /usr/broker-web/app/
+RUN yarn
+# Bundle app source
+COPY . /usr/broker-web/app
+
+EXPOSE 3000
+CMD [ "yarn","prodStart" ]

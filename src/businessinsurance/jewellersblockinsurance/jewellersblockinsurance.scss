@@ -1,0 +1,550 @@
+@import '../../css/mixins.scss';
+@import '../../css/themes.scss';
+
+.jewellersblkinsu-tab-imagebannermain-en {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+  @include for-tablet-portrait-up {
+    height: 465px;
+  }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .jewellersblkinsu-tab-imagebannermain-en {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.jewellersblkinsu-tab-imagebannermain-en h1.jewellersblkinsu-banner-heading-en {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.jewellersblkinsu-banner-con-en {
+    width: 1200px;
+    margin: 0px auto;
+}
+.jewellersblkinsu-bdy-en {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .jewellersblkinsu-banner-con-en {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.jewellersblkinsu-tab-btn-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    margin-top: 30px;
+}
+.jewellersblkinsu-tab-btn-item-en {
+    flex: 0 auto;
+    background: $white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: $vdblue;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.jewellersblkinsu-tab-btn-item-active-en {
+    flex: 0 auto;
+    background: #b10e1f !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.propertyinsutab-banne-sec-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.propertyinsutab-banne-sec-en h1.jewellersblkinsu-banner-heading-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    padding-top: 20px;
+    @include for-tablet-portrait-up {
+        padding-top: 40px;
+    }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .propertyinsutab-banne-sec-en h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.jewellersblkinsu-tab-imagebannermain-en {
+    width: 100%;
+}
+.jewellersblkinsu-banner-con-en {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.jewellersblkinsu-dflex-en {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.jewellersblkinsu-dlex-lft-en {
+    flex: 0 auto;
+    width: 600px;
+    padding-right: 50px;
+}
+.jewellersblkinsu-dlex-lft-en h2.pagetitle-en {
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-dlex-lft-en p.pg-txt-con {
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-dlex-lft-en h3.whykrinsu-title-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.jewellersblkinsu-whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-pins-list-dksp-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.jewellersblkinsu-pins-list-dksp-en .jewellersblkinsu-lt-one-dksp-en, .jewellersblkinsu-pins-list-dksp-en .jewellersblkinsu-lt-two-dksp-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.jewellersblkinsu-pins-list-dksp-en .jewellersblkinsu-lt-one-dksp-en img, .jewellersblkinsu-pins-list-dksp-en .jewellersblkinsu-lt-two-dksp-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.jewellersblkinsu-pins-list-dksp-en .jewellersblkinsu-lt-one-dksp-en {
+    width: 20%;
+}
+.jewellersblkinsu-pins-list-dksp-en .jewellersblkinsu-lt-two-dksp-en {
+    width: 80%;
+}
+.jewellersblkinsu-lft-pins-list-dksp-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.jewellersblkinsu-lft-pins-list-dksp-en .jewellersblkinsu-lft-one-dksp-en, .jewellersblkinsu-lft-pins-list-dksp-en .jewellersblkinsu-lft-two-dksp-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.jewellersblkinsu-lft-pins-list-dksp-en .jewellersblkinsu-lft-one-dksp-en img,
+.jewellersblkinsu-lft-pins-list-dksp-en .jewellersblkinsu-lft-two-dksp-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.jewellersblkinsu-lft-pins-list-dksp-en .jewellersblkinsu-lft-one-dksp-en {
+    width: 25%;
+}
+.jewellersblkinsu-lft-pins-list-dksp-en .jewellersblkinsu-lft-two-dksp-en {
+    width: 75%;
+}
+
+h3.jewellersblkinsu-page-sbu-title-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-pins-list-dsk-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.jewellersblkinsu-pins-list-dsk-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+.jewellersblkinsu-pins-list-dsk-itemimg-en img {
+    width: 15px;
+}
+.jewellersblkinsu-pins-list-dsk-item-en {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+.jewellersblkinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.jewellersblkinsu-pins-list-en .jewellersblkinsu-lt-one-en, .jewellersblkinsu-pins-list-en .jewellersblkinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.jewellersblkinsu-pins-list-en .jewellersblkinsu-lt-one-en img, .jewellersblkinsu-pins-list-en .jewellersblkinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.jewellersblkinsu-pins-list-en .jewellersblkinsu-lt-one-en {
+    width: 46%;
+}
+.jewellersblkinsu-pins-list-en .jewellersblkinsu-lt-two-en {
+    width: 54%;
+}
+.jewellersblkinsu-dlex-rgt-en {
+    flex: 0 auto;
+    width: 600px;
+}
+.jewellersblkinsu-dlex-rgt-en img {
+    width: 100%;
+}
+p.jewellersblkinsu-txt-con {
+    flex: 0 auto;
+    width: 100%;
+}
+h4.jewellersblkinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.jewellersblkinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.jewellersblkinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.jewellersblkinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+.jewellersblkinsu-keypoint-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.jewellersblkinsu-keypoint-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+.jewellersblkinsu-keypoint-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+.jewellersblkinsu-keypoint-item-en {
+    flex: 0 auto;
+    width: 96%;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+.jewellersblkinsu-kpnt-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.jewellersblkinsu-kpnt-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+.jewellersblkinsu-kpnt-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+.jewellersblkinsu-kpnt-item-en {
+    flex: 0 auto;
+    width: 97%;
+    margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+
+
+/* MOBILE SECTION CSS STARTS HERE */
+.jewellersblkinsu-mob-main-en {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-mob-main-en h2.jewellersblkinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.jewellersblkinsu-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+.jewellersblkinsu-mob-img-en img {
+    width: 100%;
+}
+.jewellersblkinsu-mob-txt-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+h3.jewellersblkinsu-whykrinsu-mob-title-en {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.jewellersblkinsu-pins-list-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.jewellersblkinsu-pins-list-mob-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+    padding-top: 3px;
+}
+.jewellersblkinsu-pins-list-mob-itemimg-en img {
+    width: 22px;
+}
+.jewellersblkinsu-pins-list-mob-item-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+.jewellersblkinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.jewellersblkinsu-mob-whykrlist-item-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+}
+.jewellersblkinsu-mob-whykrlist-item-en img {
+    width: 21px;
+    margin-right: 5px;
+}
+h3.jewellersblkinsu-subtitle-en, h4.jewellersblkinsu-subtitle-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px;
+}
+.jewellersblkinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.jewellersblkinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.jewellersblkinsu-mob-keyfeatures-img-en img {
+    width: 20px;
+    padding-top: 5px
+}
+.jewellersblkinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px 20px;
+    padding: 0px;
+}
+.jewellersblkinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 20px 8%;
+    padding: 0px;
+}
+.dropdown-sec {
+    background: #F7F7F7;
+    padding: 30px 20px 20px 20px;
+    position: fixed;
+    text-align: center;
+    left: 0px;
+    right: 0px;
+    top: 65px;
+    border-bottom: #ECECEC solid 1px;
+}
+.form-select {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: $vdblue !important;
+    height: 45px !important;
+    
+}
+.form-select option {
+    margin: 10px 0px !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+/* MOBILE SECTION CSS STARTS HERE */

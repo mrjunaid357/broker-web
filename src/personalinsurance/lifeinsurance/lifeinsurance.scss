@@ -1,0 +1,621 @@
+@import '../../css/themes.scss';
+@import '../../css/mixins.scss';
+
+.lifeinsu-tab-imagebannermain-en {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .lifeinsu-tab-imagebannermain-en {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.lifeinsu-tab-imagebannermain-en h1.lifeinsu-banner-heading-en {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.lifeinsu-banner-con-en {
+    width: 1200px;
+    margin: 0px auto;
+}
+.lifeinsu-bdy-en {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .lifeinsu-banner-con-en {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.lifeinsu-tab-btn-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+    margin-top: 30px;
+}
+.lifeinsu-tab-btn-item-en {
+    flex: 0 auto;
+    background: $white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: $vdblue;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.lifeinsu-tab-btn-item-active-en {
+    flex: 0 auto;
+    background: #b10e1f !important;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    padding: 8px 35px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.lifeinsu-tab-banne-sec-en {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.lifeinsu-tab-banne-sec-en h1.lifeinsu-banner-heading-en {
+    flex: 0 auto;
+    padding-top: 80px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .lifeinsu-tab-banne-sec-en h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+
+/* ACCORDING CSS STARTS HERE **** /
+
+/*Acco*/
+.acc-container {
+    max-width: 100%;
+    width: 100%;
+  }
+  .acc {
+    margin-bottom: 10px;
+  }  
+  .acc-head-en {
+    background-color: #ccc;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    padding: 8px 10px;
+    margin: 0px;
+    position: relative;
+    cursor: pointer;
+   }
+   .acc-head-en.active {
+     background-color: #b10e1f;
+     color: #fff;
+    }
+   .acc-head-en::before,
+   .acc-head-en::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    background-color: #fff;
+    transition: all .3s;
+   }
+   .acc-head-en::before {
+    right: 20px;
+    width: 3px;
+    height: 20px;
+    margin-top: -10px;
+  }
+  .acc-head-en::after {
+    right: 11px;
+    width: 20px;
+    height: 3px;
+    margin-top: -2px;
+  }
+  .acc-head-en p {
+    padding: 0px 18px 0px 0px;
+    margin: 0px;
+   }
+  .acc-content {
+    padding: 15px 10px;
+    display: none;
+  } 
+  .acc-head-en.active::before {
+      transform: rotate(90deg);
+  }
+
+.acc-content h2.person-hdtitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    
+    color: $vdblue;
+}
+.acc-content h3.person-subtitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    
+    color: $vdblue;
+    margin: 20px 0px 10px;
+}
+.acc-content h4.person-sub-twotitle-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 20px 0px 10px;
+}
+.acc-content p.txt-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    padding: 0px;
+    margin: 0px 0px 10px;
+}
+.acc-content .tab-keyfeatures-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+.acc-content .plin-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+
+}
+.acc-content .plin-mob-img-en img {
+    width: 100%;
+}
+/* .tab-keyfeatures-q-mob-en {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 10px;
+}
+.tab-keyfeatures-mob-en .tab-keyfeatures-q-mob-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.tab-keyfeatures-mob-en .tab-keyfeatures-ans-mob-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px;
+    padding: 0px;
+}
+.tab-lifinsu-fet-mob-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 18px;
+    padding: 0px;
+    justify-content: flex-start;
+    align-items: flex-start;
+} */
+/* .tab-lifinsu-fet-mob-en img {
+    flex: 0 auto;
+    width: 20px;
+    margin-right: 5px;
+    margin-top: 0px;
+}
+.tab-lifinsu-fet-mob-en strong {
+    width: 100%;
+}
+.tab-lifinsu-fet-mob-en p {
+    float: left;
+    width: 100%;
+}
+.acc-content .tab-pins-list-en-mob-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en, .tab-pins-list-en-mob-en .lt-two-mob-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en img, .tab-pins-list-en-mob-en .lt-two-mob-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.tab-pins-list-en-mob-en .lt-one-mob-en {
+    width: 100%;
+}
+.tab-pins-list-en-mob-en .lt-two-mob-en {
+    width: 100%;
+} */
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.lifeinsu-tab-imagebannermain-en {
+    width: 100%;
+}
+.lifeinsu-banner-con-en {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.lifeinsu-dflex-en {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.lifeinsu-dlex-lft-en {
+    flex: 0 auto;
+    width: 600px;
+    padding-right: 50px;
+}
+.lifeinsu-dlex-lft-en h2.pagetitle-en {
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.lifeinsu-dlex-lft-en p.pg-txt-con {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.lifeinsu-whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    color: $vdblue;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.lifeinsu-page-sbu-title-en {
+    float: left;
+    width: 100%;
+    margin: 5px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.lifeinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 0px 0px 20px;
+    width: 100%;
+}
+.lifeinsu-pins-list-en .lifeinsu-lt-one-en, .lifeinsu-pins-list-en .lifeinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.lifeinsu-pins-list-en .lifeinsu-lt-one-en img, .lifeinsu-pins-list-en .lifeinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.lifeinsu-pins-list-en .lifeinsu-lt-one-en {
+    width: 25%;
+}
+.lifeinsu-pins-list-en .lifeinsu-lt-two-en {
+    width: 75%;
+}
+.lifeinsu-dlex-rgt-en {
+    flex: 0 auto;
+    width: 600px;
+}
+.lifeinsu-dlex-rgt-en img {
+    width: 100%;
+}
+p.lifeinsu-txt-con {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    flex: 0 auto;
+    width: 100%;
+}
+h4.lifeinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.lifeinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.lifeinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.lifeinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.lifeinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+.lifeinsu-keyfeatures {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+p.lifeinsu-lifinsu-fet {
+    flex: 0 1 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 15px;
+    padding: 0px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+p.lifeinsu-lifinsu-fet img {
+    width: 15px;
+    margin-right: 5px;
+    margin-top: 7px;
+}
+p.lifeinsu-subtxt {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    padding-left: 4%;
+}
+/* MOBILE SECTION CSS STARTS HERE */
+.lifeinsu-mob-main-en {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.lifeinsu-mob-main-en h2.lifeinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.lifeinsu-mob-img-en {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+
+}
+.lifeinsu-mob-img-en img {
+    width: 100%;
+
+}
+.lifeinsu-mob-txt-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+h3.lifeinsu-whykrinsu-mob-title-en {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: center;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.lifeinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.lifeinsu-mob-whykrlist-item-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+}
+.lifeinsu-mob-whykrlist-item-en img {
+    width: 22px;
+    margin-right: 5px;
+}
+h3.lifeinsu-subtitle-en, h4.lifeinsu-subtitle-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: $vdblue;
+    margin: 10px 0px;
+}
+.lifeinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.lifeinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.lifeinsu-mob-keyfeatures-img-en img {
+    width: 22px;
+    margin-top: 4px;
+}
+.lifeinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 89%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    margin: 0px 0px 20px 25px;
+    padding: 0px;
+}
+.lifeinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 15px 10%;
+    padding: 0px;
+}
+/* MOBILE SECTION CSS STARTS HERE */
+
+.benefits-lifeinsu-features-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+}
+p.benefits-lifeinsu-features-item-en {
+    flex: 0 1 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: justify;
+    margin: 0px 0px 15px;
+    padding: 0px;
+}
+p.benefits-lifeinsu-features-item-en img {
+    width: 15px;
+    margin-right: 6px;
+    margin-top: -2px;
+}
+h3.whykrinsu-title-en {
+    float: left;
+    width: 100%;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.lifeinsu-mob-main-en h1.lifeinsu-mob-main-title-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: center;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.lifeinsu-banne-sec-en h1.homeinsu-banner-heading-en {
+    flex: 0 1 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: #003964;
+    padding-top: 100px;
+}

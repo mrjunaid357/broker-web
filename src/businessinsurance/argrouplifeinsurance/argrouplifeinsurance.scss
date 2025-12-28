@@ -1,0 +1,551 @@
+@import '../../css/mixins.scss';
+@import '../../css/themes.scss';
+
+.grplifeinsu-tab-imagebannermain-ar {
+    float: left;
+    width: 100%;
+    background: url(https://cdn.insuranceinbox.com/krImages/products_tabs_bg_01.jpg) no-repeat top center;
+    padding: 5% 0px 0px 0px;
+    height: 413px;
+  background-size: cover;
+  background-position: top;
+  @include for-tablet-portrait-up {
+    height: 465px;
+  }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .grplifeinsu-tab-imagebannermain-ar {
+        float: left;
+        width: 100%;
+        background: $white;
+        padding: 80px 10px 0px;
+        margin-top: 15px;
+        height: auto;
+}
+.grplifeinsu-tab-imagebannermain-ar h1.grplifeinsu-banner-heading-ar {
+    display: block;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bold;    
+    color: $vdblue;
+    text-align: center;
+}
+}
+.grplifeinsu-banner-con-ar {
+    width: 1200px;
+    margin: 0px auto;
+}
+.grplifeinsu-bdy-ar {
+    float: left;
+    width: 100%;
+    margin-bottom: 100px;
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .grplifeinsu-banner-con-ar {
+        width: 100%;
+        margin: 0px auto;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS STARTS HERE */
+.grplifeinsu-tab-btn-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row-reverse wrap;
+    margin-top: 20px;
+    @include for-tablet-portrait-up {
+        margin-top: 10px;
+    }
+    .grplifeinsu-tab-btn-item-ar {
+        flex: 0 auto;
+        background: $white;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: $vdblue;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    .grplifeinsu-tab-btn-item-active-ar {
+        flex: 0 auto;
+        background: $vdblue !important;
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+        color: #fff;
+        padding: 8px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+}
+/* DESKTOP BANNER BUTTONS CSS ENDS HERE */
+.propertyinsutab-banne-sec-ar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.propertyinsutab-banne-sec-ar h1.grplifeinsu-banner-heading-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    padding-top: 20px;
+    @include for-tablet-portrait-up {
+        padding-top: 40px;
+    }
+}
+@media all and (min-width:320px) and (max-width: 767px) {
+    .propertyinsutab-banne-sec-ar h1 {
+        flex: 0 auto;
+        font-size: 22px;
+        font-weight: bold;
+        color: $mred;
+        padding-top: 40px;
+    }
+}
+
+@media screen and (max-width: 650px) {
+}
+@media screen and (max-width: 400px) {
+}
+
+/* RESPONSIVE CSS STARTS HERE  */
+
+@media all and (min-width:320px) and (max-width: 767px) {
+}
+/* TAB CSS STARTS HERE Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:1200px) {
+.grplifeinsu-tab-imagebannermain-ar {
+    width: 100%;
+}
+.grplifeinsu-banner-con-ar {
+    width: 98%;
+    margin: 0px auto;
+    padding: 20px;
+}
+}
+/* TAB CSS ENDS HERE Medium devices (landscape tablets, 768px and up) */
+
+.grplifeinsu-dflex-ar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-flow: row;
+    width: 100%;
+    padding-top: 25px;
+}
+.grplifeinsu-dlex-lft-ar {
+    flex: 0 auto;
+    width: 600px;
+    padding-left: 50px;
+}
+.grplifeinsu-dlex-lft-ar h2.pagetitle-ar {
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+    text-align: right;
+}
+.grplifeinsu-dlex-lft-ar p.grplifeinsu-txt-con {
+    float: left;
+    width: 100%;
+    margin: 0px 0px 1rem 0px;
+    padding: 0px 0px 0px 0px;
+}
+.grplifeinsu-dlex-lft-ar h3.grplifeinsu-whykrinsu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.grplifeinsu-whykrinsu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+h3.grplifeinsu-page-sbu-title-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    margin: 10px 0px 15px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.grplifeinsu-pins-list-dksp-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-flow: row wrap;
+}
+.grplifeinsu-pins-list-dksp-ar .grplifeinsu-lt-one-dksp-ar, .grplifeinsu-pins-list-dksp-ar .grplifeinsu-lt-two-dksp-ar {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.grplifeinsu-pins-list-dksp-ar .grplifeinsu-lt-one-dksp-ar img, .grplifeinsu-pins-list-dksp-ar .grplifeinsu-lt-two-dksp-ar img {
+    width: 15px;
+    margin-left: 10px;
+}
+.grplifeinsu-pins-list-dksp-ar .grplifeinsu-lt-one-dksp-ar {
+    width: 25%;
+}
+.grplifeinsu-pins-list-dksp-ar .grplifeinsu-lt-two-dksp-ar {
+    width: 75%;
+}
+.grplifeinsu-pins-list-dsk-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.grplifeinsu-pins-list-dsk-itemimg-en {
+    flex: 0 auto;
+    width: 2%;
+    margin-bottom: 15px;
+}
+.grplifeinsu-pins-list-dsk-itemimg-en img {
+    width: 15px;
+}
+.grplifeinsu-pins-list-dsk-item-en {
+    flex: 0 auto;
+    width: 97%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin-bottom: 15px;
+}
+.grplifeinsu-pins-list-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    margin: 20px 0px;
+}
+.grplifeinsu-pins-list-en .grplifeinsu-lt-one-en, .grplifeinsu-pins-list-en .grplifeinsu-lt-two-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: $vdblue;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.grplifeinsu-pins-list-en .grplifeinsu-lt-one-en img, .grplifeinsu-pins-list-en .grplifeinsu-lt-two-en img {
+    width: 15px;
+    margin-right: 10px;
+}
+.grplifeinsu-pins-list-en .grplifeinsu-lt-one-en {
+    width: 46%;
+}
+.grplifeinsu-pins-list-en .grplifeinsu-lt-two-en {
+    width: 54%;
+}
+.grplifeinsu-dlex-rgt-ar {
+    flex: 0 auto;
+    width: 600px;
+}
+.grplifeinsu-dlex-rgt-ar img {
+    width: 100%;
+}
+p.grplifeinsu-txt-con-ar {
+    float: left;
+    width: 100%;
+    text-align: right;
+    flex: 0 auto;
+}
+h4.grplifeinsu-keyfet-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: $vdblue;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.grplifeinsu-keyfeatures-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.grplifeinsu-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px;
+    padding: 0px;
+}
+.grplifeinsu-keyfeatures-q-en img {
+    width: 15px;
+    margin-right: 3px;
+    margin-top: -3px;
+}
+.grplifeinsu-keyfeatures-ans-en {
+    flex: 0 auto;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 25px 23px;
+    padding: 0px;
+}
+.grplifeinsu-keypoint-en {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.grplifeinsu-keypoint-itemimg-en {
+    flex: 0 auto;
+    width: 3%;
+    margin-bottom: 15px;
+}
+.grplifeinsu-keypoint-itemimg-en img {
+    width: 15px;
+    margin-top: -2px;
+}
+.grplifeinsu-keypoint-item-ar {
+    flex: 0 auto;
+    width: 96%;
+    margin-left: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.grplifeinsu-kpnt-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.grplifeinsu-kpnt-itemimg-ar {
+    flex: 0 auto;
+    width: 2%;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.grplifeinsu-kpnt-itemimg-ar img {
+    width: 15px;
+    margin-top: -2px;
+}
+.grplifeinsu-kpnt-item-ar {
+    flex: 0 auto;
+    width: 97%;
+    margin-left: 0px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+
+/* MOBILE SECTION CSS STARTS HERE */
+.grplifeinsu-mob-main-ar {
+    float: left;
+    width: 100%;
+    padding: 72px 15px 20px;
+    margin: 0px 0px 0px 0px;
+}
+.grplifeinsu-mob-main-ar h2.grplifeinsu-mob-main-title-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+.grplifeinsu-mob-img-ar {
+    width: 100%;
+    display: block;
+    margin: 20px 0px;
+}
+.grplifeinsu-mob-img-ar img {
+    width: 100%;
+}
+.grplifeinsu-mob-txt-ar {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin: 0px 0px 20px;
+    padding: 0px;
+}
+// .grplifeinsu-mob-numtxt-ar {
+//     float: left;
+//     width: 100%;
+//     font-family: 'Poppins', sans-serif;
+//     font-size: 20px;
+//     font-weight: 400;
+//     color: $vdblue;
+//     text-align: left;
+//     margin: 0px 0px 20px;
+//     padding: 0px;
+// }
+h3.grplifeinsu-whykrinsu-mob-title-ar {
+    float:left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px 20px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.grplifeinsu-pins-list-mob-ar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    margin: 0px;
+    width: 100%;
+}
+.grplifeinsu-pins-list-mob-itemimg-ar {
+    flex: 0 auto;
+    width: 3%;
+    text-align: right;
+    margin-bottom: 15px;
+    padding-top: 3px;
+}
+.grplifeinsu-pins-list-mob-itemimg-ar img {
+    width: 22px;
+}
+.grplifeinsu-pins-list-mob-item-ar {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: $black;
+    text-align: right;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.grplifeinsu-mob-whykrlist-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+}
+.grplifeinsu-mob-whykrlist-item-ar {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: $black;
+    text-align: right;
+    margin-bottom: 15px;
+}
+.grplifeinsu-mob-whykrlist-item-ar img {
+    width: 21px;
+    margin-left: 5px;
+}
+h3.grplifeinsu-subtitle-en, h4.grplifeinsu-subtitle-en {
+    float: left;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: $vdblue;
+    text-align: right;
+    margin: 10px 0px;
+}
+.grplifeinsu-mob-keyfeatures-en {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    flex-flow: row wrap;
+    width: 100%;
+    margin-top: 50px;
+}
+.grplifeinsu-mob-keyfeatures-img-en {
+    flex: 0 auto;
+    width: 3%;
+}
+.grplifeinsu-mob-keyfeatures-img-en img {
+    width: 20px;
+    padding-top: 5px
+}
+.grplifeinsu-mob-keyfeatures-q-en {
+    flex: 0 auto;
+    width: 90%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: right;
+    margin: 0px 0px 20px 20px;
+    padding: 0px;
+}
+.grplifeinsu-mob-keyfeatures-ans-en {
+    flex: 0 auto;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: $vdblue;
+    text-align: justify;
+    margin: 10px 10px 20px 8%;
+    padding: 0px;
+}
+.dropdown-sec {
+    background: #F7F7F7;
+    padding: 30px 20px 20px 20px;
+    position: fixed;
+    text-align: center;
+    left: 0px;
+    right: 0px;
+    top: 65px;
+    border-bottom: #ECECEC solid 1px;
+}
+.form-select {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    color: $vdblue !important;
+    height: 45px !important;
+    
+}
+.form-select option {
+    margin: 10px 0px !important;
+    font-size: 13px !important;
+    color: #000 !important;
+}
+/* MOBILE SECTION CSS STARTS HERE */
