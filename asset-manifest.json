@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/broker-web/static/css/main.933f4b9f.css",
+    "main.js": "/broker-web/static/js/main.f8c7e546.js",
+    "static/js/787.2da092cf.chunk.js": "/broker-web/static/js/787.2da092cf.chunk.js",
+    "static/media/poppins-medium-webfont.svg": "/broker-web/static/media/poppins-medium-webfont.d978a663cbb9446b7306.svg",
+    "static/media/poppins-regular-webfont.svg": "/broker-web/static/media/poppins-regular-webfont.43ed788aada044e5679c.svg",
+    "static/media/poppins-bold-webfont.svg": "/broker-web/static/media/poppins-bold-webfont.3bc2db64c1b5e2964ab3.svg",
+    "static/media/poppins-medium-webfont.eot": "/broker-web/static/media/poppins-medium-webfont.8b09936a7d919f5f02c7.eot",
+    "static/media/poppins-regular-webfont.eot": "/broker-web/static/media/poppins-regular-webfont.c07721a5e4a7ce46a1d2.eot",
+    "static/media/poppins-medium-webfont.ttf": "/broker-web/static/media/poppins-medium-webfont.47e885fb7450bf622c9e.ttf",
+    "static/media/poppins-bold-webfont.eot": "/broker-web/static/media/poppins-bold-webfont.79ae709b0e316adb8d2b.eot",
+    "static/media/poppins-regular-webfont.ttf": "/broker-web/static/media/poppins-regular-webfont.70107099d745f9ab1c6d.ttf",
+    "static/media/poppins-bold-webfont.ttf": "/broker-web/static/media/poppins-bold-webfont.fd98f6938c7f6b26dc79.ttf",
+    "static/media/products_tabs_bg_01.webp": "/broker-web/static/media/products_tabs_bg_01.9afb7deef86e951a9405.webp",
+    "static/media/poppins-bold-webfont.woff": "/broker-web/static/media/poppins-bold-webfont.1dbba6c921bc5a3ac1c3.woff",
+    "static/media/poppins-medium-webfont.woff": "/broker-web/static/media/poppins-medium-webfont.1dcf32f94a56c4aff218.woff",
+    "static/media/poppins-regular-webfont.woff": "/broker-web/static/media/poppins-regular-webfont.072ae565c7029cf4ddd9.woff",
+    "static/media/circledlines.webp": "/broker-web/static/media/circledlines.de9a2c495577925480b7.webp",
+    "static/media/poppins-bold-webfont.woff2": "/broker-web/static/media/poppins-bold-webfont.5db36c9259d84b91aaad.woff2",
+    "static/media/poppins-medium-webfont.woff2": "/broker-web/static/media/poppins-medium-webfont.99a039b68bc39c9d2249.woff2",
+    "static/media/poppins-regular-webfont.woff2": "/broker-web/static/media/poppins-regular-webfont.a73ba3a3c46ec6899b9a.woff2",
+    "static/media/footer_bg2.webp": "/broker-web/static/media/footer_bg2.d2c835504c50b0895dda.webp",
+    "index.html": "/broker-web/index.html",
+    "main.933f4b9f.css.map": "/broker-web/static/css/main.933f4b9f.css.map",
+    "main.f8c7e546.js.map": "/broker-web/static/js/main.f8c7e546.js.map",
+    "787.2da092cf.chunk.js.map": "/broker-web/static/js/787.2da092cf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.933f4b9f.css",
+    "static/js/main.f8c7e546.js"
+  ]
+}
