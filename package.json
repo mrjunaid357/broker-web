@@ -1,6 +1,6 @@
 {
   "name": "omanbr",
-  "homepage": "https://h26.fdf.mywebsitetransfer.com",
+  "homepage": "https://mrjunaid357.github.io/broker-web",
   "private": true,
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.4",
@@ -11,7 +11,7 @@
     "bootstrap-icons": "^1.9.1",
     "drawflow": "^0.0.59",
     "google-map-react": "^2.2.0",
-    "react": "^17.0.2",
+    "react": "15.x || 16.x || 17.x",
     "react-bootstrap": "^2.5.0",
     "react-dom": "^17.0.2",
     "react-email-editor": "^1.6.1",
@@ -30,8 +30,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -50,5 +50,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
